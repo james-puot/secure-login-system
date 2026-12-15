@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regitration Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <h2>Student Registration Form</h2>
+
+  <p id="message" style="color:red"></p>
+
+  <form action="register.php"id="regForm" method="POST">
+
+    <label for="name">Full Name:</label>
+    <input type="text" name="name" id="name" placeholder="Enter your name">
+     <label for="email">Email:</label>
+    <input type="email" name="email" id="email" placeholder="Enter your email">
+     <label for="password">Password:</label>
+    <input type="password" name="password" id="password" placeholder="Enter your password">
+    <label for="gender">Gender:</label>
+    <input type="radio"name="gender" id="male" value="male">Male
+    <input type="radio"name="gender" id="female" value="female">Female
+    <input type="radio"name="gender" id="other" value="other">Other
+    <label for="course">Course:</label>
+    <select name="course" id="course">
+      <option value="">--select a course--</option>
+      <option value="computer">Computer Science</option>
+      <option value="business">Business Adminstration</option>
+      <option value="medicine">Medicine and Surgery</option>
+      <option value="education">Education</option>
+      <option value="nursing">Nursing</option>
+      <option value="law">Law</option>
+    </select>
+    <button type="submit" name="register" title=
+    "Click here to submit your form " class="submit">Submit</button>
+    <button type="reset" name="reset" title="Warning! Fields will be reset to their initial values" class="reset">Reset</button>
+    
+  </form>
+  
+  <script src="script.js"></script>
+
+</body>
+</html>
